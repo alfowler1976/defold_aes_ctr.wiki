@@ -54,3 +54,33 @@ Returns:
 
 * (string): The binary string containing the IV, encrypted data and checksum. return nil if fails
 * (string): error string (optional. only returns if fail)
+
+## aes_ctr.encrypt_using_seed_v2(data, seed)
+
+Encrypts the data using an AES function. It generates a key (derived from the seed) an IV internally. The return is a string with the encrypted data, IV and checksum for tampering detection. This provides a little more protection against reverse engineering as the key is never revealed in lua.
+This uses values from the **project.settings** file for key generation
+
+
+Parameters:
+
+* data (string): The raw binary or text string to be encrypted
+* seed (string): A string to act as a basis for a seed
+
+Returns:
+
+* (string): The binary string containing the IV, encrypted data and checksum
+
+
+## aes_ctr.decrypt_using_seed_v2(data, seed)
+
+decrypts data (previously encoded using aes_ctr.encrypt_using_seed) and detects tampering. This provides a little more protection against reverse engineering as the key is never revealed in lua. This uses values from the **project.settings** file for key generation
+
+Parameters:
+
+* data (string): The raw binary or text string to be encrypted/decrypted.
+* seed (string): A string to act as a basis for a seed
+
+Returns:
+
+* (string): The binary string containing the IV, encrypted data and checksum. return nil if fails
+* (string): error string (optional. only returns if fail)
