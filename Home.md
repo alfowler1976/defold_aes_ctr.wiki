@@ -6,4 +6,6 @@ I originally developed this extension to securely encrypt game data stored in Lu
 
 It uses the tiny-AES implementation from https://github.com/kokke/tiny-AES-c/tree/master.
 
-Please fully read the **[Installation](https://github.com/alfowler1976/defold_aes_ctr/wiki/Installation)** and **[Important Notes](https://github.com/alfowler1976/defold_aes_ctr/wiki/Important-notes)**
+** Please fully read the **[Installation](https://github.com/alfowler1976/defold_aes_ctr/wiki/Installation)** and **[Important Notes](https://github.com/alfowler1976/defold_aes_ctr/wiki/Important-notes)** **
+
+
