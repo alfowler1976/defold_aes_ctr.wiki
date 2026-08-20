@@ -58,7 +58,7 @@ Returns:
 ## aes_ctr.encrypt_using_seed_v2(data, seed)
 
 Encrypts the data using an AES function. It generates a key (derived from the seed) an IV internally. The return is a string with the encrypted data, IV and checksum for tampering detection. This provides a little more protection against reverse engineering as the key is never revealed in lua.
-This uses values from the **project.settings** file for key generation
+This uses values from the **game.project** file for key generation
 
 
 Parameters:
@@ -73,7 +73,7 @@ Returns:
 
 ## aes_ctr.decrypt_using_seed_v2(data, seed)
 
-decrypts data (previously encoded using aes_ctr.encrypt_using_seed) and detects tampering. This provides a little more protection against reverse engineering as the key is never revealed in lua. This uses values from the **project.settings** file for key generation
+decrypts data (previously encoded using aes_ctr.encrypt_using_seed) and detects tampering. This provides a little more protection against reverse engineering as the key is never revealed in lua. This uses values from the **game.project** file for key generation
 
 Parameters:
 
